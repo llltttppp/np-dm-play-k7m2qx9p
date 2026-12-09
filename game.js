@@ -96,11 +96,9 @@
     if (!lv.targets.every((t) => state.placed.has(t.id))) return;
     state.completed.add(lv.id); saveDone(); updateChrome();
     clearGhosts();
-    // Show completed art + animated gif
-    const still = $("successStill");
-    if (still) still.src = lv.completed + "?t=" + Date.now();
+    // Show only clean animation derived from completed preset (no stacked still + overlay GIF)
     successGif.src = lv.gif + "?t=" + Date.now();
-    $("successText").textContent = "这一关完成啦！看看 Maisy 动起来～";
+    $("successText").textContent = "这一关完成啦！Maisy 打扮好啦～";
     modal.hidden = false;
   }
 

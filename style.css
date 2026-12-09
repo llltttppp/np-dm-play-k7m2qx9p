@@ -58,4 +58,4 @@ html,body{margin:0;padding:0;height:100%;background:#1a2744;color:#222;
 .home .note{font-size:12px;opacity:.85;max-width:280px;margin-top:14px}
 .done-dot,.todo-dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin:0 2px;border:2px solid #222}
 .done-dot{background:#7ed957}.todo-dot{background:#ddd}
-.modal-card #successStill{width:100%;border:3px solid #222;border-radius:14px;background:#fff;margin-bottom:8px}
+
