@@ -25,7 +25,7 @@ window.MAISY_LEVELS = [
    en:"Find Maisy’s pirate clothes.", zh:"找出 Maisy 的海盗衣服（上衣和帽子）。", landscape:false,
    targets:[
      {id:"pirate-shirt", item:"pirate-shirt.png", x:0.53, y:0.50, w:0.50, h:0.28},
-     {id:"pirate-hat", item:"pirate-hat.png", x:0.55, y:0.095, w:0.278, h:0.17}
+     {id:"pirate-hat", item:"pirate-hat.png", x:0.55, y:0.165, w:0.278, h:0.17}
    ],
    choices:["pirate-shirt.png","pirate-hat.png","crown.png","sweater-yellow.png","tutu.png"]},
   {id:8, scene:"assets/scenes/page-08.jpg", completed:"assets/completed/page-08.jpg", gif:"assets/gifs/level-08.gif",
