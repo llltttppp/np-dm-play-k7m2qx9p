@@ -17,27 +17,22 @@
       </div>
       <button type="button" id="btnNext" class="nav-btn" aria-label="下一关">▶</button>
     </header>
-
     <section id="prompt" class="prompt">
       <p id="promptEn" class="en"></p>
       <p id="promptZh" class="zh"></p>
     </section>
-
     <section id="stageWrap" class="stage-wrap">
-      <div id="stage" class="stage">
+      <div id="stage" class="stage portrait">
         <img id="sceneImg" class="scene" alt="scene" draggable="false" />
         <div id="placedLayer" class="placed-layer"></div>
-        <div id="hintLayer" class="hint-layer"></div>
       </div>
     </section>
-
     <section id="tray" class="tray" aria-label="贴纸选项"></section>
-
     <div id="toast" class="toast" hidden></div>
-
     <div id="successModal" class="modal" hidden>
       <div class="modal-card">
         <h2>太棒了！🎉</h2>
+        <img id="successStill" alt="completed scene" />
         <img id="successGif" alt="success animation" />
         <p id="successText"></p>
         <div class="modal-actions">
@@ -46,7 +41,6 @@
         </div>
       </div>
     </div>
-
     <div id="home" class="home">
       <h1>Dress Maisy</h1>
       <p class="sub">给 Maisy 贴贴纸 · 手机也能玩</p>

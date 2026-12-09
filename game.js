@@ -97,6 +97,8 @@
     state.completed.add(lv.id); saveDone(); updateChrome();
     clearGhosts();
     // Show completed art + animated gif
+    const still = $("successStill");
+    if (still) still.src = lv.completed + "?t=" + Date.now();
     successGif.src = lv.gif + "?t=" + Date.now();
     $("successText").textContent = "这一关完成啦！看看 Maisy 动起来～";
     modal.hidden = false;
