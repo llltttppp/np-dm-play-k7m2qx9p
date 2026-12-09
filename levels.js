@@ -11,7 +11,7 @@ window.MAISY_LEVELS = [
    en:"Can you find Maisy’s kite? And her sweater?", zh:"找找 Maisy 的风筝，还有她的毛衣。", landscape:false,
    targets:[
      {id:"sweater", item:"sweater-red-dots.png", x:0.36, y:0.67, w:0.32, h:0.24},
-     {id:"kite", item:"kite.png", x:0.625, y:0.205, w:0.14, h:0.20}
+     {id:"kite", item:"kite.png", x:0.625, y:0.220, w:0.14, h:0.20}
    ],
    choices:["kite.png","sweater-red-dots.png","balloon.png","crown.png","vest-green-hearts.png"]},
   {id:6, scene:"assets/scenes/page-06.jpg", completed:"assets/completed/page-06.jpg", gif:"assets/gifs/level-06.gif",
@@ -25,7 +25,7 @@ window.MAISY_LEVELS = [
    en:"Find Maisy’s pirate clothes.", zh:"找出 Maisy 的海盗衣服（上衣和帽子）。", landscape:false,
    targets:[
      {id:"pirate-shirt", item:"pirate-shirt.png", x:0.53, y:0.50, w:0.50, h:0.28},
-     {id:"pirate-hat", item:"pirate-hat.png", x:0.55, y:0.115, w:0.278, h:0.17}
+     {id:"pirate-hat", item:"pirate-hat.png", x:0.55, y:0.095, w:0.278, h:0.17}
    ],
    choices:["pirate-shirt.png","pirate-hat.png","crown.png","sweater-yellow.png","tutu.png"]},
   {id:8, scene:"assets/scenes/page-08.jpg", completed:"assets/completed/page-08.jpg", gif:"assets/gifs/level-08.gif",
