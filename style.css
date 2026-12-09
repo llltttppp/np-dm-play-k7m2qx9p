@@ -60,3 +60,12 @@ html,body{margin:0;padding:0;height:100%;background:#1a2744;color:#222;
 .home .note{font-size:12px;opacity:.85;max-width:280px;margin-top:14px}
 .done-dot,.todo-dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin:0 2px;border:2px solid #222}
 .done-dot{background:#7ed957}.todo-dot{background:#ddd}
+
+.prompt-en-row{display:flex;align-items:center;gap:8px}
+.prompt-en-row .en{flex:1;min-width:0}
+.read-btn{flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;gap:4px;
+  min-width:76px;height:44px;padding:0 10px;border:3px solid #222;border-radius:16px;
+  background:#ffe66d;color:#1a2744;font-size:16px;font-weight:800;cursor:pointer;
+  box-shadow:3px 3px 0 #222;line-height:1}
+.read-btn .read-ico{font-size:20px}
+.read-btn:active{transform:translate(1px,1px);box-shadow:1px 1px 0 #222}

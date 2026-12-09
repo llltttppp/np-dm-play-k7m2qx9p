@@ -22,6 +22,27 @@
     state.placed = new Set();
   }
 
+  let narrator = null;
+
+  function stopNarration() {
+    if (!narrator) return;
+    narrator.pause();
+    try { narrator.currentTime = 0; } catch (_) {}
+    narrator = null;
+  }
+
+  function playNarration() {
+    stopNarration();
+    const lv = levels[state.index];
+    const src = "assets/audio/level-" + String(lv.id).padStart(2, "0") + ".mp3";
+    const audio = new Audio(src);
+    narrator = audio;
+    const playPromise = audio.play();
+    if (playPromise && playPromise.catch) {
+      playPromise.catch(() => {});
+    }
+  }
+
   function saveDone() {
     localStorage.setItem("maisyDone", JSON.stringify([...state.completed]));
   }
@@ -106,6 +127,7 @@
   function renderLevel() {
     clearGhosts();
     clearPlaced();
+    stopNarration();
     modal.hidden = true;
     const lv = levels[state.index];
     stage.classList.toggle("landscape", !!lv.landscape);
@@ -296,6 +318,10 @@
     // Do NOT clear dragging on lostpointercapture — on some phones it fires
     // before pointerup and would cancel a valid drop.
   }
+
+  $("btnRead").addEventListener("click", () => {
+    playNarration();
+  });
 
   $("btnStart").addEventListener("click", () => {
     home.hidden = true;
