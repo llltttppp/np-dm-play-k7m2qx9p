@@ -1,0 +1,60 @@
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0;height:100%;background:#1a2744;color:#222;
+  font-family:"Trebuchet MS","Segoe UI",system-ui,sans-serif;overflow:hidden}
+#app{max-width:480px;margin:0 auto;height:100%;height:100dvh;display:flex;flex-direction:column;
+  background:linear-gradient(#dff3ff,#fff8e8);position:relative;touch-action:none}
+.top{display:flex;align-items:center;gap:8px;padding:10px 12px 6px;flex-shrink:0}
+.nav-btn{width:48px;height:48px;border:4px solid #222;border-radius:16px;background:#ffe66d;
+  font-size:22px;font-weight:700;cursor:pointer;box-shadow:3px 3px 0 #222}
+.nav-btn:disabled{opacity:.35;cursor:default}
+.title-wrap{flex:1;text-align:center}
+.level-title{font-size:18px;font-weight:800;color:#1a2744}
+.progress{font-size:13px;color:#456;margin-top:2px}
+.prompt{padding:0 14px 8px;flex-shrink:0}
+.prompt .en{margin:0;font-size:17px;font-weight:800;line-height:1.25;color:#111}
+.prompt .zh{margin:4px 0 0;font-size:14px;color:#555}
+.stage-wrap{flex:1;min-height:0;display:flex;align-items:center;justify-content:center;padding:0 10px}
+.stage{position:relative;width:100%;max-height:100%;aspect-ratio:3/4;background:#fff;
+  border:4px solid #222;border-radius:18px;overflow:hidden;box-shadow:4px 4px 0 #222}
+.stage.landscape{aspect-ratio:4/3}
+.scene{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#fff;pointer-events:none}
+.placed-layer,.hint-layer{position:absolute;inset:0;pointer-events:none}
+.placed-item{position:absolute;transform:translate(-50%,-50%);pointer-events:none;
+  filter:drop-shadow(1px 2px 0 rgba(0,0,0,.15))}
+.tray{flex-shrink:0;display:flex;gap:10px;overflow-x:auto;padding:10px 12px 16px;
+  background:rgba(255,255,255,.75);border-top:3px solid #222;min-height:118px;
+  -webkit-overflow-scrolling:touch}
+.sticker{flex:0 0 auto;width:88px;height:88px;border:3px solid #222;border-radius:18px;
+  background:#fff;display:flex;align-items:center;justify-content:center;cursor:grab;
+  touch-action:none;user-select:none;box-shadow:3px 3px 0 #222;position:relative}
+.sticker img{max-width:76px;max-height:76px;pointer-events:none;user-select:none}
+.sticker.used{opacity:.35;pointer-events:none}
+.sticker.dragging{opacity:.2}
+.drag-ghost{position:fixed;z-index:50;pointer-events:none;transform:translate(-50%,-50%);
+  width:100px;height:100px;display:flex;align-items:center;justify-content:center;
+  filter:drop-shadow(3px 4px 0 rgba(0,0,0,.25))}
+.drag-ghost img{max-width:100%;max-height:100%}
+.toast{position:absolute;left:50%;bottom:140px;transform:translateX(-50%);
+  background:#fff;border:3px solid #222;border-radius:16px;padding:10px 16px;
+  font-size:15px;font-weight:700;z-index:40;box-shadow:3px 3px 0 #222;max-width:86%}
+.modal{position:absolute;inset:0;background:rgba(20,30,60,.55);display:flex;align-items:center;
+  justify-content:center;z-index:60;padding:16px}
+.modal[hidden],.toast[hidden],.home[hidden]{display:none!important}
+.modal-card{background:#fff8e8;border:4px solid #222;border-radius:22px;padding:16px;
+  width:min(100%,360px);text-align:center;box-shadow:5px 5px 0 #222}
+.modal-card h2{margin:0 0 10px;font-size:26px}
+.modal-card img{width:100%;border:3px solid #222;border-radius:14px;background:#fff}
+.modal-card p{font-size:15px;margin:10px 0}
+.modal-actions{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+.big-btn{appearance:none;border:4px solid #222;border-radius:18px;background:#7ed957;
+  color:#111;font-size:18px;font-weight:800;padding:14px 22px;cursor:pointer;
+  box-shadow:3px 3px 0 #222}
+.big-btn.secondary{background:#ffe66d}
+.home{position:absolute;inset:0;z-index:70;background:linear-gradient(#2b5cff,#ff5a7a);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px;text-align:center;color:#fff}
+.home h1{font-size:42px;margin:0;text-shadow:3px 3px 0 #111}
+.home .sub{font-size:18px;margin:8px 0 16px}
+.home-art{width:min(70%,240px);border:4px solid #111;border-radius:20px;margin-bottom:18px;background:#fff}
+.home .note{font-size:12px;opacity:.85;max-width:280px;margin-top:14px}
+.done-dot{display:inline-block;width:10px;height:10px;border-radius:50%;background:#7ed957;margin:0 2px;border:2px solid #222}
+.todo-dot{display:inline-block;width:10px;height:10px;border-radius:50%;background:#ddd;margin:0 2px;border:2px solid #222}

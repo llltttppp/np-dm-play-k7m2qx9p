@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <title>Dress Maisy 贴纸小游戏</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app">
+    <header class="top">
+      <button type="button" id="btnPrev" class="nav-btn" aria-label="上一关">◀</button>
+      <div class="title-wrap">
+        <div id="levelTitle" class="level-title">Dress Maisy</div>
+        <div id="progress" class="progress"></div>
+      </div>
+      <button type="button" id="btnNext" class="nav-btn" aria-label="下一关">▶</button>
+    </header>
+
+    <section id="prompt" class="prompt">
+      <p id="promptEn" class="en"></p>
+      <p id="promptZh" class="zh"></p>
+    </section>
+
+    <section id="stageWrap" class="stage-wrap">
+      <div id="stage" class="stage">
+        <img id="sceneImg" class="scene" alt="scene" draggable="false" />
+        <div id="placedLayer" class="placed-layer"></div>
+        <div id="hintLayer" class="hint-layer"></div>
+      </div>
+    </section>
+
+    <section id="tray" class="tray" aria-label="贴纸选项"></section>
+
+    <div id="toast" class="toast" hidden></div>
+
+    <div id="successModal" class="modal" hidden>
+      <div class="modal-card">
+        <h2>太棒了！🎉</h2>
+        <img id="successGif" alt="success animation" />
+        <p id="successText"></p>
+        <div class="modal-actions">
+          <button type="button" id="btnReplay" class="big-btn secondary">再看一遍</button>
+          <button type="button" id="btnContinue" class="big-btn">下一关 ▶</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="home" class="home">
+      <h1>Dress Maisy</h1>
+      <p class="sub">给 Maisy 贴贴纸 · 手机也能玩</p>
+      <img class="home-art" src="assets/scenes/page-01.jpg" alt="cover" />
+      <button type="button" id="btnStart" class="big-btn">开始玩</button>
+      <p class="note">给家里小朋友玩的小游戏，来自自己的贴纸书扫描页。</p>
+    </div>
+  </div>
+  <script src="levels.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>
